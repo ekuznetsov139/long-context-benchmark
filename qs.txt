@@ -1,0 +1,35 @@
+=====
+
+Answer the following questions, one line per question.
+
+1. What is Tim's profession?
+   A) Doctor  
+   B) Teacher  
+   C) IT specialist  
+   D) Construction worker  
+
+2. What is the name of the priest who declared Tim a holy man?
+   A) Father Sergei  
+   B) Father Ivan  
+   C) Father Dmitri  
+   D) Father Alexei  
+
+3. How many wives did Tim supposedly have according to the priest?
+   A) One  
+   B) Two  
+   C) Three  
+   D) Four  
+
+4. What is the name of the youngest "wife"?
+   A) Marina  
+   B) Sveta  
+   C) Anya  
+   D) Natalya  
+
+5. What is the name of the German tax auditor?
+   A) Sonja  
+   B) Elena  
+   C) Olga  
+   D) Natalya 
+
+=====
